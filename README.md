@@ -57,6 +57,7 @@ Below is a curated table of the top commercial SaaS platforms for stock control,
 | **[Katana MRP](https://katanamrp.com/)** 🏭 | Modern cloud manufacturing and inventory platform focused on real-time production planning, BOMs, and live stock tracking. | $299/mo | 14-Day Free Trial (Full feature access) | ~$10.3M Revenue ($67M+ Funding) |
 | **[Finale Inventory](https://www.finaleinventory.com/)** 🏬 | High-volume cloud inventory system for multi-channel e-commerce sellers with strong barcode and warehouse automation. | $99/mo | 14-Day Free Trial (Up to 500 orders/mo) | ~$2.2M Revenue (Acquired by Descartes) |
 | **[Sortly](https://www.sortly.com/)** 📱 | Simple, visual inventory tracking software popular with small businesses, field teams, and asset management needs. | $49/mo | Free Plan: 1 user, 100 entries | ~$1M–$3.1M Revenue |
+| **[logiciel-gestion-de-stock.fr](https://logiciel-gestion-de-stock.fr/)** 📦 | Online stock tracking (in/out movements, inventories) for small shops, craftspeople, very small businesses and associations, with per-product alert thresholds, continuous stock valuation and a mobile-friendly interface (French-language). | See website (paid plans) | Free plan, limited number of products | Small independent publisher |
 
 ---
 
